@@ -4,4 +4,13 @@ This repository contains final project progress and final deliverables focusing 
 ## Authors
 Hailey Rodriguez\
 Lexi Leach\
-Olivia Pozytko
+Olivia Pozytko\
+
+# A- Renewable Energy and Transmission Line Proximity 
+
+# B- The problem this project addresses is finding areas to improve transmission proximity from renewable energy projects to lower energy losses. Aka. from source to distribution 
+
+# C- The advantage of using python for this project is cut down time spent cleaning data. Another advantage is we were able to automate these steps to make the process easier for each renewable energy source: hydro, wind, and solar
+
+# D- List of Required Packages: pandas, geopandas, matplotlib.pyplot, matplotlib.backends.backend_pdf, rasterio, pathlib, 
+
