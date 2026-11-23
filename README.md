@@ -30,3 +30,30 @@ Expected Output
         - renewable energy potential 
 
 # F- Links to Code Data sets
+1. wind_turbines.geojson\
+This data set provides onshore and offshore wind turbine locations in the US. This will be used to plot each wind turbine's proximate location, so we can measure the distance to a transmission line.\
+**Source:** https://energy.usgs.gov/uswtdb/data/
+
+2. hydro_clean.geojson\
+This data provides hydro facility locations in the US. This will be used to plot each facility to measure the distance from facility to transmission line
+**Source** https://toolkit.climate.gov/tool/hydrogis-viewer
+
+3. solar_us.geojson\
+This data provides solar facilitiy locations in the US. This will be used to plot each facility to measure the distance from facility to transmission line. 
+**Source** https://energy.usgs.gov/uspvdb/
+    A. solar_ghi_lower48.tif \
+        This data provides a .tif file that used rasterio to read Solar Atlas raster data and turn it into a numpy array. This cleaned .tif file shows solar irradance in the United states 
+        **Source** https://globalsolaratlas.info/download/world
+
+
+4. transmission_lines.geojson\
+This data provide the framework on the US grid with transmission lines spanning the entire country.
+**Source:** https://gis-fws.opendata.arcgis.com/datasets/fws::us-electric-power-transmission-lines/about
+
+# G- A link to at least one usage example and its resulting output.
+
+# H Contributions 
+
+Hailey Rodriguez\
+Lexi Leach\
+Olivia Pozytko\ Worked on cleaning the solar facilities data set and mapping solar irradance. Solar Irradance map can be used to show solar potential in places where solar is abundant. I used AI to create the solar irradance map because the data set was so large and I wasn't sure what to do. AI used rasterio, a package that reads raster data and creates numpy arrays. After the numpy array was created, I was able to clip the US Solar Irradance data to the solar facilities map to see where solar is abundant and where solar has the potential to be used as an energy source. 
