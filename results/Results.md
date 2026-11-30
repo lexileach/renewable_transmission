@@ -15,8 +15,7 @@ The atlas begins with a statewide overview and is followed by pages for individu
 https://github.com/lexileach/renewable_transmission/tree/main/results
 
 ## What the Results Show
-The atlas helps identify how closely existing renewable energy locations are distributed around transmission infrastructure at ideal voltage levels identified by the National Renewable Energy
-Laboratory. The statewide page gives an overall picture of each states' renewable energy makeup and ease of transmission, while county pages make local differences easier to see. The pie charts provide a comparison of how many locations fall within the 3 km buffer versus outside it.
+The atlas identifies how close existing renewable energy locations are to transmission lines at ideal voltage levels, identified by the National Renewable Energy Laboratory. The statewide page gives an overall picture of each states' renewable energy makeup and ease of transmission, while county pages make local differences easier to see. The pie charts provide a comparison of how many locations fall within the 3 km buffer versus outside it.
 
 Changing the minimum voltage also changes which transmission lines are included. For example, selecting 230 kV includes fewer lines than selecting 69 kV, so the analysis can show how proximity results change when only larger transmission corridors are examined. This addresses the project's goal of using an automated GIS workflow to compare renewable energy and transmission infrastructure across locations and energy types.
 
