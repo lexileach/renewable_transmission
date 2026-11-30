@@ -58,7 +58,7 @@ state_boundary = selected_state.geometry.iloc[0]
 print("Calculating the number of renewables per state and county")
 # select renewable dataset
 if renewable_type == "wind":
-    renewables = gpd.read_file("wind energy/data/wind_turbines.geojson")
+    renewables = gpd.read_file("wind/data/wind_turbines.geojson")
     renewables = renewables[["p_name", "geometry"]].copy()
 
 elif renewable_type == "solar":
