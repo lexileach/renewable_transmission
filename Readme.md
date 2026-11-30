@@ -8,7 +8,6 @@ Olivia Pozytko
 
 
 
-<<<<<<< HEAD
 
 # A- Project Name
 Renewable Energy and Transmission Line Proximity
@@ -23,7 +22,6 @@ Python was able to cut down time spent cleaning data and automated steps to make
 pandas, geopandas, matplotlib.pyplot, matplotlib.backends.backend_pdf, rasterio, pathlib, numpy
 
 # E- Instructions for Running the Repeatable Code
-=======
 ## A- Project Name
 Renewable Energy and Transmission Line Proximity
 
@@ -37,18 +35,14 @@ Python was able to cut down time spent cleaning data and automated steps to make
 pandas, geopandas, matplotlib.pyplot, matplotlib.backends.backend_pdf, rasterio, pathlib, numpy
 
 ## E- Instructions for Running the Repeatable Code
->>>>>>> 32e03f746ed50906834e79efa188b067466678b9
 Inputs 1. State - State Code ex. "KS","NC" 2. Renewable Type - "solar" , "wind" , "hydro" 3. Minimum Voltage -69, 115, 230
 
 Expected Output 1. PDF Atlas - renewable project by state - proximity of project to transmission - renewable energy potential
 
-<<<<<<< HEAD
 # F- Links to Code Data sets
 1. wind_turbines.geojson
-=======
 ## F- Links to Code Data sets
 wind_turbines.geojson
->>>>>>> 32e03f746ed50906834e79efa188b067466678b9
 This data set provides onshore and offshore wind turbine locations in the US. This will be used to plot each wind turbine's proximate location, so we can measure the distance to a transmission line.
 Source: https://energy.usgs.gov/uswtdb/data/
 
@@ -64,15 +58,12 @@ This data provides a .tif file that used rasterio to read Solar Atlas raster dat
 5. transmission_lines.geojson
 This data provide the framework on the US grid with transmission lines spanning the entire country. Source: https://gis-fws.opendata.arcgis.com/datasets/fws::us-electric-power-transmission-lines/about
 
-<<<<<<< HEAD
 # G- A link to at least one usage example and its resulting output.
 # H Contributions
 
-=======
 ## G- A link to at least one usage example and its resulting output.
 H Contributions
->>>>>>> 32e03f746ed50906834e79efa188b067466678b9
-Hailey Rodriguez\
+Hailey Rodriguez\ I created a branch for each energy type so we could each work on our own data without overwriting anyone else's. I found the hydropower data, Oak Ridge National Laboratory's Existing Hydropower Assets Plant Database (2026), and the transmission line data, the U.S. Electric Power Transmission Lines dataset (2024). I also helped find the USGS U.S. Wind Turbine Database and ruled out a handful of datasets that turned out to be outdated. For the hydropower data, I kept and renamed the important columns, turned latitude and longitude into geographic points and removed plants outside the contiguous US. Then I calculated each plant's distance to its nearest transmission line, grouped those distances into ranges and made the hydropower maps, including the national map of how far each plant sits from the grid. Finally, I merged my hydropower branch into main, cleaned up the hydropower folder and wrote up the hydropower data documentation.
 
 Lexi Leach\
 
