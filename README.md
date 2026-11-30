@@ -7,32 +7,25 @@ Lexi Leach\
 Olivia Pozytko
 
 
-GEOG 592: Final Project
-This repository contains final project progress and final deliverables focusing on automating the proximity of renewable energy sources to transmission lines in the United States.
 
-Authors
-Hailey Rodriguez
-Lexi Leach
-Olivia Pozytko\
-
-A- Project Name
+## A- Project Name
 Renewable Energy and Transmission Line Proximity
 
-B- Problem Addressed
+## B- Problem Addressed
 The problem this project addresses is finding areas to improve transmission proximity from renewable energy projects to lower energy losses. Aka. from source to distribution
 
-C- The advantage of using python for this project ||ADD MORE!
+## C- The advantage of using python for this project ||ADD MORE!
 Python was able to cut down time spent cleaning data and automated steps to make the process easier for each renewable energy source: hydro, wind, and solar
 
-D- List of Required Packages--
+## D- List of Required Packages--
 pandas, geopandas, matplotlib.pyplot, matplotlib.backends.backend_pdf, rasterio, pathlib, numpy
 
-E- Instructions for Running the Repeatable Code
+## E- Instructions for Running the Repeatable Code
 Inputs 1. State - State Code ex. "KS","NC" 2. Renewable Type - "solar" , "wind" , "hydro" 3. Minimum Voltage -69, 115, 230
 
 Expected Output 1. PDF Atlas - renewable project by state - proximity of project to transmission - renewable energy potential
 
-F- Links to Code Data sets
+## F- Links to Code Data sets
 wind_turbines.geojson
 This data set provides onshore and offshore wind turbine locations in the US. This will be used to plot each wind turbine's proximate location, so we can measure the distance to a transmission line.
 Source: https://energy.usgs.gov/uswtdb/data/
@@ -47,7 +40,7 @@ This data provides a .tif file that used rasterio to read Solar Atlas raster dat
 transmission_lines.geojson
 This data provide the framework on the US grid with transmission lines spanning the entire country. Source: https://gis-fws.opendata.arcgis.com/datasets/fws::us-electric-power-transmission-lines/about
 
-G- A link to at least one usage example and its resulting output.
+## G- A link to at least one usage example and its resulting output.
 H Contributions
 Hailey Rodriguez\
 
