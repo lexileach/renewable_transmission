@@ -40,26 +40,26 @@ This example analyzes wind turbine locations in North Carolina relative to trans
 
 ## Data Sources
 1. wind_turbines.geojson
-This data set provides onshore and offshore wind turbine locations in the US. This will be used to plot each wind turbine's proximate location, so we can measure the distance to a transmission line.
+This data set provides onshore and offshore wind turbine locations in the US. This will be used to plot each wind turbine's proximate location, so we can measure the distance to a transmission line.\
 **Source:** https://energy.usgs.gov/uswtdb/data/
 
 2. hydro_clean.geojson
-This data provides hydro facility locations in the US. This will be used to plot each facility to measure the distance from facility to transmission lines.
+This data provides hydro facility locations in the US. This will be used to plot each facility to measure the distance from facility to transmission lines.\
 **Source:** https://toolkit.climate.gov/tool/hydrogis-viewer
 
 3. solar_us.geojson
-This data provides large-scale solar facilitiy locations in the US. This will be used to plot each facility to measure the distance from facility to transmission lines. 
+This data provides large-scale solar facilitiy locations in the US. This will be used to plot each facility to measure the distance from facility to transmission lines.\
 **Source:** https://energy.usgs.gov/uspvdb/ 
 
 4. solar_ghi_lower48.tif
-This data provides a .tif file that used rasterio to read Solar Atlas raster data and turn it into a numpy array. This cleaned .tif file shows solar irradance in the United States. 
+This data provides a .tif file that used rasterio to read Solar Atlas raster data and turn it into a numpy array. This cleaned .tif file shows solar irradance in the United States.\ 
 **Source:** https://globalsolaratlas.info/download/world
 
 5. transmission_lines.geojson
-This data provide the framework on the US grid with transmission lines spanning the entire country. We separated the data into 69–114 kV, 115–229 kV, and 230+ kV files.
+This data provide the framework on the US grid with transmission lines spanning the entire country. We separated the data into 69–114 kV, 115–229 kV, and 230+ kV files.\
 **Source:** https://gis-fws.opendata.arcgis.com/datasets/fws::us-electric-power-transmission-lines/about
 
-6. U.S. Census Bureau cartographic boundary files
+6. U.S. Census Bureau cartographic boundary files\
 **Source:** https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html
 
 ## Usage Example
@@ -68,13 +68,13 @@ This data provide the framework on the US grid with transmission lines spanning 
 python3 final_code.py NC wind 115
 ```
 #### Statewide Output for North Carolina solar at 115 kV
-![Statewide Renewable Energy Atlas](images/statewide_atlas.jpeg)
+![Statewide Renewable Energy Atlas](results/images/statewide_atlas.jpeg)
 
 #### County Output for Alamance County, NC solar at 115 kV
-![County Renewable Energy Atlas](images/county_atlas.jpeg)
+![County Renewable Energy Atlas](results/images/county_atlas.jpeg)
 
 #### Atlas
-![Statewide Renewable Energy Atlas](pdfs/NC_solar_115kv_atlas.pdf)
+![Statewide Renewable Energy Atlas](results/pdfs/NC_solar_115kv_atlas.pdf)
 
 ## Contributions
 **Hailey Rodriguez:** I created a branch for each energy type so we could each work on our own data without overwriting anyone else's. I found the hydropower data, Oak Ridge National Laboratory's Existing Hydropower Assets Plant Database (2026), and the transmission line data, the U.S. Electric Power Transmission Lines dataset (2024). I also helped find the USGS U.S. Wind Turbine Database and ruled out a handful of datasets that turned out to be outdated. For the hydropower data, I kept and renamed the important columns, turned latitude and longitude into geographic points and removed plants outside the contiguous US. Then I calculated each plant's distance to its nearest transmission line, grouped those distances into ranges and made the hydropower maps, including the national map of how far each plant sits from the grid. Finally, I merged my hydropower branch into main, cleaned up the hydropower folder and wrote up the hydropower data documentation.
