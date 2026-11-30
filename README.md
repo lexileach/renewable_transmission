@@ -15,7 +15,7 @@ The problem this project addresses is finding areas to improve transmission prox
 # C- The advantage of using python for this project ||ADD MORE!
 Python was able to cut down time spent cleaning data and automated  steps to make the process easier for each renewable energy source: hydro, wind, and solar
 
-# D- List of Required Packages--
+# D- List of Required Packages
  pandas, geopandas, matplotlib.pyplot, matplotlib.backends.backend_pdf, rasterio, pathlib, numpy
 
 # E-  Instructions for Running the Repeatable Code  
